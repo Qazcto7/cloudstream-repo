@@ -1,8 +1,8 @@
 {
-  "name": "Oygy8b5F Cloudstream Repo",
-  "description": "20 Türkçe film ve dizi kaynağı içeren Cloudstream eklenti reposu",
+  "name": "Qazcto7 Cloudstream Repo",
+  "description": "Cloudstream için 20 Türkçe film ve dizi kaynağı",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/builds/plugins.json"
+    "https://raw.githubusercontent.com/Qazcto7/cloudstream-repo/builds/plugins.json"
   ]
 }
